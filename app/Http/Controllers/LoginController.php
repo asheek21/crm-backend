@@ -20,6 +20,6 @@ class LoginController extends Controller
             ]);
         }
 
-        return loginSuccessResponse($user);
+        return successResponse($user);
     }
 }

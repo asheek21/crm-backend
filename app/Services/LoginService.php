@@ -21,12 +21,11 @@ class LoginService
         ->through([
             ValidateUserAction::class,
             FindUserAction::class,
-            CreateUserTokenAction::class
+            // CreateUserTokenAction::class
         ])
         ->via('execute')
         ->then(function($loginDto) {
             return [
-                'token' => $loginDto->token,
                 'user' => $loginDto->user
             ];
         });

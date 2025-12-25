@@ -13,7 +13,7 @@ if (! function_exists('errorResponse')) {
 }
 
 if (! function_exists('successResponse')) {
-    function successResponse(array $data = [],int $code = 200): JsonResponse {
+    function successResponse(mixed $data,int $code = 200): JsonResponse {
         return response()->json([
             'success' => true,
             'data' => $data,
